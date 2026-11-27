@@ -12,6 +12,8 @@
 The complete engineering portal, 3D interactive procedural rig animation, and workshop fabrication gallery are live at:  
 👉 **[https://omkarchaudhary10.github.io/SmartHydro/](https://omkarchaudhary10.github.io/SmartHydro/)**
 
+Mirror (Darshan Mahajan): **[https://darshanrmahajan001-cmd.github.io/SmartHydro/](https://darshanrmahajan001-cmd.github.io/SmartHydro/)**
+
 ---
 
 ## 📌 Executive Summary & Abstract
